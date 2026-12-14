@@ -1,5 +1,8 @@
 # LC2: LiDAR-Camera Cross-Modal Place Recognition
 
+> **Looking for LC2++ (Full-Database 6-DoF Metric Localization & Verification)?**  
+> Our follow-up IEEE T-RO extension, **LC2++: Geometry-Grounded Metric Localization via Cross-Modal Dense Matching** (with DINOv3 + LoRA, MINIMA-RoMa, P3P-RANSAC, pretrained adapters, and demo video), is available at **[alexjunholee/lc2pp](https://github.com/alexjunholee/lc2pp)**.
+
 ## Overview
 
 LC2 is a cross-modal place recognition system that matches LiDAR range images against camera-derived depth images for loop closure detection. The method converts both modalities into a shared representation space using a dual VGG16 encoder with modality-specific branches, trained through a two-phase pipeline: contrastive pre-training with GeM pooling followed by triplet fine-tuning with NetVLAD aggregation.
